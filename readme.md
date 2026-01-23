@@ -1,4 +1,4 @@
-# 🧠 LLM-Powered SQL Generator (Local & Free)
+# LLM-Powered SQL Generator (Local & Free)
 
 Convert natural-language questions into safe, executable SQL using a **local LLM** (Ollama) and **DuckDB** — no paid APIs, no cloud dependencies.
 
@@ -6,7 +6,7 @@ This project demonstrates how LLMs can be safely integrated into modern **data e
 
 ---
 
-## 🚀 Features
+## Features
 - Natural language → SQL generation using **local LLMs** (Llama 3 / Mistral)
 - **Schema-aware prompting** to reduce hallucinations
 - **SELECT-only SQL guard** for safety
@@ -17,7 +17,7 @@ This project demonstrates how LLMs can be safely integrated into modern **data e
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 User Question  
 → Streamlit UI  
@@ -29,7 +29,7 @@ User Question
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - Python
 - Streamlit
 - DuckDB
@@ -39,9 +39,4 @@ User Question
 
 ---
 
-## ⚙️ Setup (Local)
-
-### 1. Install Ollama
-```bash
-ollama pull llama3.1
-ollama serve
+## Setup (Local)
